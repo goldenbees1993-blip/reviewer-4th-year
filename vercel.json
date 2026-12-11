@@ -1,0 +1,5 @@
+{
+  "rewrites": [
+    { "source": "/", "destination": "/Multi Subject Final Exam Reviewer.html" }
+  ]
+}
